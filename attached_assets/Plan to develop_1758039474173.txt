@@ -1,0 +1,91 @@
+Calendrier Révisé (15 jours de travail)
+
+Semaine 1: Fondations et Données Médicales (16-22 Septembre)
+
+Jour 1 (16 Sept) - Sécurité et Configuration
+Sécuriser l'authentification (supprimer identifiants par défaut)
+
+Ajouter l'expiration de session (30 minutes)
+
+Implémenter le verrouillage après 5 tentatives échouées
+
+Créer un fichier requirements.txt pour Replit
+
+Jour 2 (17 Sept) - Structure des Données Médicales
+Vous: Rechercher 20 codes CIM-10 les plus critiques pour ICU
+
+Moi: Créer la structure pour intégrer ces codes
+
+Ajouter des catégories médicales pertinentes (sepsis, AVC, IRA, etc.)
+
+Jour 3 (18 Sept) - Interface Médecin Optimisée
+Simplifier le formulaire de saisie (réduire à 5-7 champs max)
+
+Ajouter des sélecteurs au lieu de zones de texte quand possible
+
+Implémenter des valeurs par défaut intelligentes
+
+Jour 4 (19 Sept) - Codes CIM-10 Phase 1
+Vous: Fournir 20 codes CIM-10 avec facteurs de risque
+
+Moi: Intégrer ces codes avec leurs mots-clés
+
+Ajouter un système de pondération basé sur la spécificité
+
+Jour 5 (20 Sept) - Dashboard Amélioré
+Améliorer les visualisations données
+
+Ajouter des filtres basics (date, médecin, service)
+
+Implémenter l'export PDF des statistiques
+
+Semaine 2: Intelligence Artificielle et Validation (23-29 Septembre)
+Jour 6 (23 Sept) - Moteur de Prédiction Amélioré
+Améliorer l'algorithme de matching des symptômes
+
+Ajouter la prise en compte des interactions entre comorbidités
+
+Implémenter un scoring de confiance plus précis
+
+Jour 7 (24 Sept) - Codes CIM-10 Phase 2
+Vous: Fournir 15 codes CIM-10 supplémentaires
+
+Moi: Intégration et tests des prédictions
+
+Ajuster les poids des facteurs de risque
+
+Jour 8 (25 Sept) - Système d'Apprentissage
+Ajouter l'apprentissage des corrections des médecins
+
+Implémenter un système de feedback sur les prédictions
+
+Créer un mécanisme d'amélioration continue
+
+Jour 9 (26 Sept) - Validation Médicale Initiale
+Vous: Faire tester l'outil par 1-2 médecins
+
+Recueillir les feedbacks sur l'UX et le contenu
+
+Moi: Corriger les bugs identifiés
+
+Jour 10 (27 Sept) - Optimisations Finales
+Affiner l'interface basée sur les retours
+
+Ajuster les prédictions selon les suggestions médicales
+
+Optimiser les performances pour Replit
+
+Semaine 3: Finalisation (30 Sept - 1er Octobre)
+Jour 11 (30 Sept) - Documentation
+Créer un guide d'utilisation simple (1 page)
+
+Ajouter des tooltips et aides contextuelles
+
+Préparer un manuel d'installation pour Replit
+
+Jour 12 (1er Oct) - Préparation Livraison
+Tests finaux de l'application complète
+
+Vérification de la stabilité sur Replit
+
+Préparation de la démonstration pour votre professeur
